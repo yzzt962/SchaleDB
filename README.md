@@ -1,0 +1,2 @@
+# SchaleDB
+A student database
